@@ -107,6 +107,6 @@ FIELDS = {
     128: ('Message authentication code 2', "b", FIXED, 8),
 }
 
-# Reserved for national and private use. Networks define these themselves.
+# Reserved fields ignored, that are used by specific schemes.
 for _n in [*range(56, 64), *range(105, 128)]:
     FIELDS[_n] = ("Reserved / private use", "ans", LLL, 999)
